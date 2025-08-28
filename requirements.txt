@@ -1,0 +1,7 @@
+# Essential dependencies for AI Meme Generator Agent
+streamlit>=1.28.0
+browser-use>=0.1.0
+openai>=1.0.0
+anthropic>=0.7.0
+deepseek-ai==0.0.1
+playwright>=1.49.0
