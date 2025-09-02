@@ -1,7 +1,13 @@
 # Essential dependencies for AI Meme Generator Agent
 streamlit>=1.28.0
 browser-use>=0.1.0
-openai>=1.0.0
+openai==1.78.1
 anthropic>=0.7.0
 deepseek-ai==0.0.1
 playwright>=1.49.0
+
+# Langchain specific packages
+langchain-openai==0.3.1
+langchain-anthropic>=0.3.0
+langchain-core==0.3.63
+langchain>=0.3.14
